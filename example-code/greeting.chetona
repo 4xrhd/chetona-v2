@@ -1,0 +1,22 @@
+aromvho() {
+    prodorshon("--- User Greeting Program ---");
+    prodorshon("Please enter your name:");
+    dhoro name = grohon_shobdo();
+
+    // String concatenation
+    dhoro greeting = "Welcome to Chetona, " + name;
+    prodorshon(greeting);
+
+    prodorshon("Are you enjoying the language? (Type 'yes' or 'no')");
+    dhoro response = grohon_shobdo();
+
+    shorto(response == "yes") {
+        prodorshon("That is great to hear!");
+    } natuva(response == "no") {
+        prodorshon("Oh no, we hope to improve it soon.");
+    } onno_thay {
+        prodorshon("I did not understand your response.");
+    }
+
+    shomapti();
+}

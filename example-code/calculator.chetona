@@ -1,0 +1,40 @@
+aromvho() {
+    prodorshon("--- Simple Calculator ---");
+    
+    prodorshon("Enter first number:");
+    dhoro num1 = grohon_shonkhya();
+    
+    prodorshon("Enter second number:");
+    dhoro num2 = grohon_shonkhya();
+
+    prodorshon("Select operation (enter 1 for +, 2 for -, 3 for *, 4 for /):");
+    dhoro op = grohon_shonkhya();
+
+    dhoro result = 0;
+
+    shorto(op == 1) {
+        result = num1 + num2;
+        prodorshon("Result of addition:");
+        prodorshon(result);
+    } natuva(op == 2) {
+        result = num1 - num2;
+        prodorshon("Result of subtraction:");
+        prodorshon(result);
+    } natuva(op == 3) {
+        result = num1 * num2;
+        prodorshon("Result of multiplication:");
+        prodorshon(result);
+    } natuva(op == 4) {
+        shorto(num2 != 0) {
+            result = num1 / num2;
+            prodorshon("Result of division:");
+            prodorshon(result);
+        } onno_thay {
+            prodorshon("Error: Cannot divide by zero!");
+        }
+    } onno_thay {
+        prodorshon("Invalid operation selected!");
+    }
+
+    shomapti();
+}

@@ -1,0 +1,27 @@
+aromvho() {
+    prodorshon("--- Fibonacci Series ---");
+    prodorshon("How many numbers to generate? (Enter a number)");
+    dhoro n = grohon_shonkhya();
+
+    dhoro a = 0;
+    dhoro b = 1;
+
+    prodorshon("Fibonacci sequence:");
+
+    shorto(n >= 1) {
+        prodorshon(a);
+    }
+    shorto(n >= 2) {
+        prodorshon(b);
+    }
+
+    dhoro next = 0;
+    jotokhon(dhoro i = 3; i <= n; i = i + 1) {
+        next = a + b;
+        prodorshon(next);
+        a = b;
+        b = next;
+    }
+
+    shomapti();
+}

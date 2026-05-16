@@ -1,0 +1,31 @@
+aromvho() {
+    // Variable declaration
+    dhoro x = 10;
+    dhoro y = 20;
+
+    // String literal and variables
+    prodorshon("Hello from Chetona!");
+
+    // Simple addition
+    dhoro sum = x + y;
+    prodorshon("Sum of x and y is:");
+    prodorshon(sum);
+
+    // Conditionals
+    shorto(sum > 20) {
+        prodorshon("Sum is greater than 20");
+    } onno_thay {
+        prodorshon("Sum is less than or equal to 20");
+    }
+
+    // Loop
+    prodorshon("Counting up to 3:");
+    dhoro count = 1;
+    ghurnon(count <= 3) {
+        prodorshon(count);
+        count = count + 1;
+    }
+
+    // End of main program
+    shomapti();
+}

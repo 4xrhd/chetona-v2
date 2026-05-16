@@ -1,0 +1,28 @@
+aromvho() {
+    prodorshon("--- Number Guessing Game ---");
+    prodorshon("Try to guess the secret number!");
+
+    dhoro secret = 42;
+    dhoro guess = 0;
+    dhoro attempts = 0;
+    dhoro isCorrect = mithya;
+
+    ghurnon(isCorrect == mithya) {
+        prodorshon("Enter your guess:");
+        guess = grohon_shonkhya();
+        attempts = attempts + 1;
+
+        shorto(guess == secret) {
+            prodorshon("Congratulations! You guessed it right!");
+            prodorshon("Number of attempts:");
+            prodorshon(attempts);
+            isCorrect = shotto;
+        } natuva(guess < secret) {
+            prodorshon("Too low! Try again.");
+        } onno_thay {
+            prodorshon("Too high! Try again.");
+        }
+    }
+
+    shomapti();
+}

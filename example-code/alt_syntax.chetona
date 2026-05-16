@@ -1,0 +1,29 @@
+aromvho() {
+    prodorshon("--- Alternate Syntax Demo ---");
+    
+    dhoro x = 15;
+    dhoro y = 5;
+
+    // Using textual operators instead of symbols (+, >, ==, etc.)
+    dhoro sum = shonkolon(x, y);
+    prodorshon("Sum using 'shonkolon':");
+    prodorshon(sum);
+
+    dhoro diff = biyojon(x, y);
+    prodorshon("Difference using 'biyojon':");
+    prodorshon(diff);
+
+    dhoro mult = gunon(x, y);
+    prodorshon("Product using 'gunon':");
+    prodorshon(mult);
+
+    shorto(boro(x, y)) {
+        prodorshon("x is greater than y (using 'boro')");
+    }
+
+    shorto(shomota(10, 10)) {
+        prodorshon("10 is equal to 10 (using 'shomota')");
+    }
+
+    shomapti();
+}
